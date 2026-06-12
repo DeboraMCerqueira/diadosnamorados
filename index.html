@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Dia dos Namorados, meu amor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="effectsCanvas"></canvas>
+
+  <audio id="backgroundMusic" src="musica/Música Te amar - studio.wav" loop autoplay></audio>
+
+  <button id="musicPermission" class="music-permission">
+    Tocar nossa música ❤️
+  </button>
+
+  <header class="hero">
+    <div class="red-glow"></div>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow">Um presente feito por Débora</p>
+
+      <h1>Feliz Dia dos Namorados, meu amor</h1>
+
+      <p class="names">Emilissa & Débora</p>
+
+      <p class="hero-quote">
+        Desde 2020, a nossa história vem sendo escrita em amor, coragem e escolha.
+        Em 2024 ficamos noivas, em 2025 nos casamos, e em 2026 celebramos nosso
+        sétimo Dia dos Namorados.
+      </p>
+
+      <a href="#contador" class="hero-button">Entrar na nossa história</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="contador" class="section reveal">
+      <p class="section-kicker">Desde 2020</p>
+      <h2>O nosso amor já atravessou…</h2>
+
+      <p class="section-text">
+        Meu amor, cada segundo contado aqui é uma pequena prova de que a nossa
+        história não começou por acaso. Ela foi escolhida, cuidada, atravessada
+        e celebrada por nós duas.
+      </p>
+
+      <div class="counter-grid">
+        <div><strong id="years">0</strong><span>anos</span></div>
+        <div><strong id="months">0</strong><span>meses</span></div>
+        <div><strong id="days">0</strong><span>dias</span></div>
+        <div><strong id="hours">0</strong><span>horas</span></div>
+        <div><strong id="minutes">0</strong><span>minutos</span></div>
+        <div><strong id="seconds">0</strong><span>segundos</span></div>
+      </div>
+    </section>
+
+    <section class="section heart-section reveal stage-moment">
+      <p class="section-kicker">Meu amor em chamas</p>
+      <h2>Um coração feito para você</h2>
+
+      <div class="heart-stage">
+        <canvas id="heartCanvas"></canvas>
+
+        <div class="heart-message">
+          <h3>Vidoquinha</h3>
+          <p>
+            Tem amor que aquece. O nosso incendeia a vida.
+            Esse coração nasce em chamas para lembrar o que você acende em mim:
+            desejo, cuidado, orgulho, lar e futuro.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="section-kicker reveal">Nossa retrospectiva</p>
+      <h2 class="reveal">Sete Dias dos Namorados, uma vida inteira dentro</h2>
+
+      <div class="timeline">
+        <article class="timeline-card reveal">
+          <img src="imagens/2020.jpg" alt="Foto de 2020">
+          <div>
+            <span>2020</span>
+            <h3>O começo do nosso universo</h3>
+            <p>
+              Foi quando meu coração começou a reconhecer o seu como casa.
+              Tudo ainda era início, mas já tinha brilho de destino.
+            </p>
+            <small>Nosso primeiro capítulo.</small>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <img src="imagens/Screenshot_20231010_072841_com.instagram.android_edit_477511060727137.jpg" alt="Foto de 2021">
+          <div>
+            <span>2021</span>
+            <h3>O amor aprendendo a permanecer</h3>
+            <p>
+              A gente descobriu que amor também é cuidado, paciência, presença
+              e vontade de continuar mesmo nos dias difíceis.
+            </p>
+            <small>O ano em que o carinho virou força.</small>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal stage-moment">
+          <img src="imagens/Screenshot_20231121_144535_Instagram.jpg" alt="Foto de 2022">
+          <div>
+            <span>2022</span>
+            <h3>Nossas memórias ganharam cor</h3>
+            <p>
+              Risos, músicas, conversas e pequenos detalhes começaram a formar
+              um idioma que só nós duas entendemos.
+            </p>
+            <small>O amor ficando cada vez mais nosso.</small>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <img src="imagens/47291233.jpg" alt="Foto de 2023">
+          <div>
+            <span>2023</span>
+            <h3>Mais fortes, mais próximas, mais nossas</h3>
+            <p>
+              Eu te conheci ainda mais e te amei ainda mais. Sua força,
+              sua doçura e seu jeito viraram partes favoritas da minha vida.
+            </p>
+            <small>O ano em que o amor amadureceu sem perder magia.</small>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal stage-moment">
+          <img src="imagens/Screenshot_20231121_144615_Instagram.jpg" alt="Foto de 2024">
+          <div>
+            <span>2024</span>
+            <h3>O ano do nosso sim como noivas</h3>
+            <p>
+              Em 2024, o amor ganhou promessa. Ficamos noivas, e aquele sim
+              carregou tudo que fomos, tudo que somos e tudo que ainda vamos construir.
+            </p>
+            <small>O ano do noivado.</small>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal stage-moment">
+          <img src="imagens/47291235.jpg" alt="Foto de 2025">
+          <div>
+            <span>2025</span>
+            <h3>O ano em que nos casamos</h3>
+            <p>
+              Em 2025, o amor virou aliança, escolha oficial, família e caminho.
+              Casar com você foi transformar sentimento em lar.
+            </p>
+            <small>O ano do nosso casamento.</small>
+          </div>
+        </article>
+
+        <article class="timeline-card reveal">
+          <img src="imagens/foto_de_capa.jpg" alt="Foto de 2026">
+          <div>
+            <span>2026</span>
+            <h3>Nosso sétimo Dia dos Namorados</h3>
+            <p>
+              Meu amor, chegamos ao sétimo Dia dos Namorados com história,
+              orgulho, memória, música, casamento e um futuro lindo pela frente.
+            </p>
+            <small>Sete anos celebrando nós duas.</small>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="section-kicker reveal">Melhores momentos</p>
+      <h2 class="reveal">Fotos que parecem guardar pedacinhos da nossa alma</h2>
+
+      <div class="gallery">
+        <figure class="reveal"><img src="imagens/DSC_1038.jpg" alt=""><figcaption>Meu amor, seu sorriso ainda ilumina esse instante.</figcaption></figure>
+        <figure class="reveal"><img src="imagens/DSC_0982.jpg" alt=""><figcaption>Um dia comum que virou lembrança preciosa.</figcaption></figure>
+        <figure class="reveal"><img src="imagens/DSC_0793.jpg" alt=""><figcaption>Nós duas, do nosso jeito, criando eternidade.</figcaption></figure>
+        <figure class="reveal"><img src="imagens/DSC_0759.jpg" alt=""><figcaption>O amor também mora nos detalhes pequenos.</figcaption></figure>
+        <figure class="reveal"><img src="imagens/47291235.jpg" alt=""><figcaption>Eu viveria tudo de novo com você.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section station-section reveal stage-moment">
+      <p class="section-kicker">Estação</p>
+      <h2>Nossa rádio particular</h2>
+
+      <div class="station">
+        <div class="vinyl-wrap">
+          <div class="vinyl">
+            <img id="vinylPhoto" src="imagens/2020.jpg" alt="Foto girando no vinil">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section reveal stage-moment">
+      <p class="section-kicker">Para a minha eterna Namorada</p>
+
+      <h2>Que cada ano seja uma nova chama no nosso amor.</h2>
+
+      <p>
+        Meu amor, este site é só uma tentativa pequena de mostrar algo enorme:
+        eu amo viver a vida com você. Feliz Dia dos Namorados.
+      </p>
+
+  
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
